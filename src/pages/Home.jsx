@@ -12,11 +12,9 @@ import facebookLogo from '../../public/facebook.png'
 
 export default function Home() {
   const professions = [
-    'AI Enthusiast',
-    'Android App Developer',
-    'Time Management Expert',
-    'Computer Vision Researcher',
-    'Developer'
+    'Front-End Developer',
+    'Indegene',
+    'Responsive Web Design'
   ]
 
   const quickLinks = [
@@ -29,8 +27,11 @@ export default function Home() {
   ]
 
   const infoCards = [
-    { label: '📍 Location', value: 'Bengaluru, India' },
-    { label: '💼 Expertise', value: 'Full Stack • Problem Solving' },
+    { label: '📍 Location', value: 'Bengaluru, Karnataka, India' },
+    {
+      label: '💼 Role & Status',
+      value: 'Currently employed at Indegene as a Front-End Developer'
+    },
     { label: '📧 Contact', value: 'pr75090@gmail.com' }
   ]
 
@@ -81,8 +82,26 @@ export default function Home() {
           </h1>
 
           <p className="typing-effect home-subheading">
-            Java Developer | Frontend Developer | Vibe coder
+            Front-End Developer at Indegene
           </p>
+
+          <p className="home-intro">
+            I'm a Front-End Developer at Indegene, passionate about building responsive, user-friendly web experiences using modern web technologies.
+          </p>
+
+          <div className="home-cta">
+            <motion.a href="/projects" whileHover={{ y: -2 }} whileTap={{ scale: 0.97 }}>
+              View My Work
+            </motion.a>
+            <motion.a
+              href="/contact"
+              className="home-cta-secondary"
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.97 }}
+            >
+              Contact Me
+            </motion.a>
+          </div>
 
           <motion.div
             className="home-professions"

@@ -120,8 +120,9 @@ You have a new contact request!
           lineHeight: 1.6,
         }}
       >
-        Whether it’s a project, collaboration, or just to say hi — fill in your
-        details below, and I’ll get back to you on WhatsApp!
+        I’m always interested in connecting with developers, exploring new
+        technologies, and discussing exciting web development opportunities.
+        Send a message below and I’ll get back to you on WhatsApp.
       </motion.p>
 
       {/* 🌟 Quick Links */}

@@ -5,7 +5,7 @@ import { Github, ExternalLink } from 'lucide-react'
 const PROJECTS = [
   {
     title: '🏠 RENTEX The real estate website',
-    desc: "THIS PROJECT MAINLY FOCUSING ON RENTING, PURCHASING AND BUYING HOMES, PGS & APARTMENTS THROUGH ONLINE FACILITATED BY E-COMMERCE WHICH REALLY SAVES MANY PEOPLE'S TIME AND EFFORT. THIS REALLY SUPPORTS ECO- FRIENDLY ENVIRONMENT, ALSO SELLER CAN SELL THEIR PROPERTY BY FOLLOWING ALL THE TERMS AND CONDITIONS.",
+    desc: 'A real estate website for browsing, renting, and purchasing homes, PGs, and apartments online. The platform is designed to simplify property discovery and help sellers list properties in line with the applicable terms and conditions.',
     ss: '/rentex.jpeg', // ✅ Updated Path
     tech: ['Python', 'Php', 'MySql', 'Html', 'Css', 'Javascript'],
     live: '#',
@@ -13,7 +13,7 @@ const PROJECTS = [
   },
   {
     title: '⚡ Quick Commerce Website',
-    desc: 'This project mainly focuses on delivering medicines, food, groceries, and e-commerce products within 10 minutes through an online platform facilitated by e-commerce, which really saves many peoples time and effort. This system supports a smart and eco-friendly delivery model. Also, sellers can list and sell their products by following all the terms and conditions.',
+    desc: 'An online commerce platform concept for ordering medicines, food, groceries, and other products. It is designed to make shopping more convenient and lets sellers list products in line with the applicable terms and conditions.',
     ss: '/qk.png', // ✅ Updated Path
     tech: ['Python', 'Php', 'MySql', 'Html', 'Css', 'Javascript'],
     live: '',
@@ -116,7 +116,7 @@ export default function Projects() {
         </motion.h2>
 
         <p className="text-gray-400 mb-10">
-          A collection of my major works — blending research, AI innovation, and modern UI design.
+          A selection of academic and personal projects spanning web development, applications, and UI design.
         </p>
 
         <div
@@ -221,48 +221,52 @@ export default function Projects() {
                     gap: 10,
                   }}
                 >
-                  <motion.a
-                    href={p.code}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn"
-                    whileHover={{ scale: 1.08 }}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      background: 'rgba(255,255,255,0.05)',
-                      color: '#0ea5e9',
-                      padding: '6px 12px',
-                      borderRadius: 8,
-                      fontSize: 13,
-                      border: '1px solid rgba(0,255,255,0.1)',
-                      textDecoration: 'none',
-                    }}
-                  >
-                    <Github size={14} /> Code
-                  </motion.a>
-                  <motion.a
-                    href={p.live}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn"
-                    whileHover={{ scale: 1.08 }}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      background:
-                        'linear-gradient(90deg, #06b6d4, #0891b2)',
-                      color: '#fff',
-                      padding: '6px 12px',
-                      borderRadius: 8,
-                      fontSize: 13,
-                      textDecoration: 'none',
-                    }}
-                  >
-                    <ExternalLink size={14} /> Live
-                  </motion.a>
+                  {p.code && p.code !== '#' && (
+                    <motion.a
+                      href={p.code}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      whileHover={{ scale: 1.08 }}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 5,
+                        background: 'rgba(255,255,255,0.05)',
+                        color: '#0ea5e9',
+                        padding: '6px 12px',
+                        borderRadius: 8,
+                        fontSize: 13,
+                        border: '1px solid rgba(0,255,255,0.1)',
+                        textDecoration: 'none',
+                      }}
+                    >
+                      <Github size={14} /> Code
+                    </motion.a>
+                  )}
+                  {p.live && p.live !== '#' && (
+                    <motion.a
+                      href={p.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      whileHover={{ scale: 1.08 }}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 5,
+                        background:
+                          'linear-gradient(90deg, #06b6d4, #0891b2)',
+                        color: '#fff',
+                        padding: '6px 12px',
+                        borderRadius: 8,
+                        fontSize: 13,
+                        textDecoration: 'none',
+                      }}
+                    >
+                      <ExternalLink size={14} /> Live
+                    </motion.a>
+                  )}
                 </div>
               </div>
             </motion.div>

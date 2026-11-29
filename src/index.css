@@ -350,6 +350,35 @@ section {
   margin: 0.4rem 0 0;
   max-width: 95%;
 }
+.home-intro {
+  max-width: 650px;
+  margin: 1rem 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.7;
+}
+.home-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.25rem;
+}
+.home-cta a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 9px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.home-cta a.home-cta-secondary {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.16);
+}
 .typing-effect {
   display: inline-block;
   overflow: hidden;
@@ -1024,7 +1053,7 @@ form h3 {
     width: 0;
   }
   to {
-    width: 100%;
+    width: max-content;
   }
 }
 

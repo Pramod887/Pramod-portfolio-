@@ -1,6 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaUniversity, FaSchool, FaGraduationCap } from 'react-icons/fa';
+import {
+  FaUniversity,
+  FaSchool,
+  FaGraduationCap,
+} from 'react-icons/fa';
 
 const AboutMe = () => {
   return (
@@ -17,7 +21,7 @@ const AboutMe = () => {
         padding: '3rem 1rem',
       }}
     >
-      {/* --- About Me + Education Section --- */}
+      {/* --- About Me, Experience + Education Section --- */}
       <motion.div
         className="about-content"
         initial={{ opacity: 0, y: 20 }}
@@ -58,18 +62,109 @@ const AboutMe = () => {
             marginBottom: '1rem',
           }}
         >
-          Hi, I’m <strong>Pramod</strong> — an enthusiastic{' '}
-          <strong>MCA student</strong> passionate about software development and
-          building innovative digital solutions. I love working with{' '}
-          <strong>Java, Kotlin, and Android development</strong>, combining
-          logic and creativity to bring ideas to life.
+          I’m <strong>Pramod Kumar M</strong>, a <strong>Front-End Developer at
+          Indegene</strong> with a Master of Computer Applications background
+          and a strong interest in web development. I enjoy creating responsive,
+          user-friendly interfaces using HTML, CSS, and JavaScript.
+        </p>
+
+        <p
+          style={{
+            fontSize: '1.1rem',
+            color: 'rgba(255,255,255,0.8)',
+            marginBottom: '1rem',
+          }}
+        >
+          My development journey began with academic projects and personal web
+          applications, where I discovered an interest in building practical
+          digital solutions. I’m now gaining professional front-end experience
+          while continuing to learn and improve my development skills.
         </p>
 
         <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.8)' }}>
-          My goal is to create meaningful applications that are efficient,
-          user-friendly, and impactful — while continuously learning and
-          improving my technical expertise.
+          I’m passionate about clean UI design, responsive layouts,
+          problem-solving, and building meaningful web experiences.
         </p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.6, duration: 0.8 }}
+          style={{ marginTop: '3rem' }}
+        >
+          <h3
+            style={{
+              fontSize: '1.6rem',
+              marginBottom: '1.5rem',
+              background:
+                'linear-gradient(90deg, var(--accent), var(--accent-2))',
+              WebkitBackgroundClip: 'text',
+              color: 'transparent',
+            }}
+          >
+            Professional Experience
+          </h3>
+
+          <motion.div
+            whileHover={{
+              scale: 1.01,
+              boxShadow: '0 0 25px rgba(0,255,200,0.15)',
+            }}
+            transition={{ duration: 0.3 }}
+            style={{
+              background: 'rgba(255,255,255,0.05)',
+              borderRadius: '14px',
+              padding: '1.5rem 2rem',
+              border: '1px solid rgba(0,255,200,0.2)',
+              boxShadow: '0 0 15px rgba(0,255,200,0.05)',
+              display: 'flex',
+              alignItems: 'flex-start',
+              gap: '1.2rem',
+            }}
+          >
+            <img
+              src="/indegene.png"
+              alt="Indegene logo"
+              style={{
+                width: '64px',
+                height: '64px',
+                objectFit: 'contain',
+                flexShrink: 0,
+                borderRadius: '10px',
+                background: '#fff',
+                padding: '6px',
+              }}
+            />
+            <div>
+              <h4 style={{ color: 'var(--accent-2)', margin: '0 0 0.4rem' }}>
+                Front-End Developer
+              </h4>
+              <p style={{ margin: '0 0 0.25rem', color: 'rgba(255,255,255,0.9)' }}>
+                <strong>Indegene</strong> · Bengaluru, Karnataka, India
+              </p>
+              <p style={{ margin: '0 0 1rem', color: 'rgba(255,255,255,0.7)' }}>
+                February 2026 – Present
+              </p>
+              <ul
+                style={{
+                  margin: 0,
+                  paddingLeft: '1.2rem',
+                  color: 'rgba(255,255,255,0.8)',
+                  lineHeight: 1.8,
+                }}
+              >
+                <li>Developing and maintaining responsive web interfaces.</li>
+                <li>Building structured, visually consistent pages with HTML5 and CSS3.</li>
+                <li>Implementing frontend UI requirements from design specifications.</li>
+                <li>Debugging UI issues and improving responsiveness and cross-browser compatibility.</li>
+                <li>Collaborating with team members to complete development tasks.</li>
+              </ul>
+              <p style={{ margin: '1rem 0 0', color: 'rgba(255,255,255,0.75)' }}>
+                <strong>Technologies:</strong> HTML5, CSS3, JavaScript, Git, GitHub
+              </p>
+            </div>
+          </motion.div>
+        </motion.div>
 
         {/* --- Education Section --- */}
         <motion.div
@@ -125,7 +220,7 @@ const AboutMe = () => {
                     fontSize: '1.25rem',
                   }}
                 >
-                  MCA - Master of Computer Application
+                  MCA - Master of Computer Applications
                 </h4>
                 <p
                   style={{

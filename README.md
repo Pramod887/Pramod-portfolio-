@@ -1,20 +1,17 @@
 # 💻 Pramod Kumar M — Portfolio Website
 
-Welcome to my personal **portfolio website** built with **React.js**, **Framer Motion**, and **modern UI/UX design** principles.  
-It showcases my **projects, skills, and journey** as an aspiring **MCA student and Android developer** passionate about **AI, ML, and mobile app development**.
+Welcome to my personal **portfolio website**, built with **React.js**, **Framer Motion**, and modern UI/UX principles. It showcases my projects, technical skills, and professional experience as a **Front-End Developer at Indegene** and MCA graduate.
 
 ---
 
 ## 🌐 Live Website
-👉 **[Pramod Portfolio (Coming Soon)](https://pramod887.github.io/)**
+👉 **[Pramod Portfolio](https://pramodkumarm.netlify.app/)**
 
 ---
 
 ## 🧠 About This Project
 
-This portfolio serves as a reflection of my journey in the tech world —  
-from learning programming languages like **Java**, **C++**, and **Kotlin**,  
-to building **AI-powered** and **Android** applications.  
+This portfolio presents my work in front-end development and my projects using technologies including **HTML**, **CSS**, **JavaScript**, **Java**, and **C++**.
 
 It’s designed with a sleek **dark UI**, responsive layouts, and smooth animations using **Framer Motion**.
 
@@ -45,11 +42,11 @@ Here’s a quick look at the website layout and UI design 👇
 | Category            | Tools / Libraries                        |
 | ------------------- | ---------------------------------------- |
 | **Frontend**        | React.js, HTML5, CSS3, JavaScript (ES6+) |
-| **Styling**         | Tailwind CSS / Custom CSS                |
+| **Styling**          | Custom CSS                               |
 | **Animation**       | Framer Motion                            |
-| **Backend / API**   | Firebase, EmailJS                        |
+| **Data / Services** | Firebase, EmailJS                        |
 | **Version Control** | Git & GitHub                             |
-| **Deployment**      | GitHub Pages / Vercel                    |
+| **Deployment**      | Netlify                                  |
 
 ---
 
@@ -69,9 +66,9 @@ npm install
 
 # 4️⃣ Run the development server
 npm run dev
+```
 
-
-Now open [http://localhost:3000](http://localhost:3000) in your browser 🚀
+Now open the local URL shown by Vite (typically [http://localhost:5173](http://localhost:5173)) in your browser.
 
 ---
 
@@ -86,8 +83,7 @@ If you’d like to collaborate or just say hi 👋, feel free to reach out!
 
 ## 🌟 Deployment
 
-Deployed seamlessly on **Vercel** for continuous integration and fast CDN delivery.
-Every push to the `main` branch triggers an automatic rebuild and deployment.
+The portfolio is deployed on **Netlify**.
 
 ---
 

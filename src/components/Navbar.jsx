@@ -7,13 +7,13 @@ import useWindowWidth from '../hooks/useWindowWidth';
 // viewports. the `to` field is still used for normal routing.
 const links = [
   { label: 'Home', to: '/', sectionId: 'home' },
+  { label: 'About me', to: '/about', sectionId: 'about' },
   { label: 'Projects', to: '/projects', sectionId: 'projects' },
   { label: 'Gallery', to: '/gallery', sectionId: 'gallery' },
   { label: 'Skills', to: '/skills', sectionId: 'skills' },
   { label: 'Certificates', to: '/certificates', sectionId: 'certificates' },
   { label: 'Blog', to: '/blog', sectionId: 'blog' },
   { label: 'Resume', to: '/resume', sectionId: 'resume' },
-  { label: 'About me', to: '/about', sectionId: 'about' },
   { label: 'Contact', to: '/contact', sectionId: 'contact' },
 ];
 
@@ -74,7 +74,7 @@ export default function Navbar() {
         </motion.div>
         <div className="brand-copy">
           <h1>Pramod Kumar M</h1>
-          <span>Java • Android • Developer</span>
+          <span>Front-End Developer at Indegene</span>
         </div>
       </div>
 

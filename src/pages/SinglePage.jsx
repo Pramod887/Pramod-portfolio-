@@ -16,6 +16,9 @@ export default function SinglePage() {
       <section id="home">
         <Home />
       </section>
+      <section id="about">
+        <About />
+      </section>
       <section id="projects">
         <Projects />
       </section>
@@ -33,9 +36,6 @@ export default function SinglePage() {
       </section>
       <section id="resume">
         <Resume />
-      </section>
-      <section id="about">
-        <About />
       </section>
       <section id="contact">
         <Contact />

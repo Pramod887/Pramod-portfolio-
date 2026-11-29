@@ -55,11 +55,11 @@ export default function Resume() {
             <h3 style={{ fontSize: 24, color: "#00b4ff", marginBottom: 4 }}>
               👨‍💻 Pramod Kumar M
             </h3>
-            <p style={{ margintop: 10, fontSize: 15, color: "#ccc" }}>
-              Master of computer application|oct-2025 | Bapuji Institute of Engineering and Technology Davangere
+            <p style={{ marginTop: 10, fontSize: 15, color: "#ccc" }}>
+              Front-End Developer at Indegene | MCA Graduate
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
-              📍 Bengaluru, Karnataka
+              📍 Bengaluru, Karnataka, India
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
               ✉️ pr75090@gmail.com | 📞 +91 8105021332
@@ -80,9 +80,47 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-            Enthusiastic MCA graduate skilled in Java, Kotlin, C++, and Android development. Experienced in building innovative applications like an AI-Powered Social Media App and a Quick Commerce Platform. Passionate about creating user-focused solutions and eager to begin a professional journey in a dynamic, growth-oriented organization.
+              Front-End Developer at Indegene and MCA graduate passionate about
+              building responsive, user-friendly web interfaces. Experienced in
+              academic and personal projects, with a focus on HTML, CSS,
+              JavaScript, and clean UI implementation.
             </p>
           </motion.div>
+        </motion.div>
+
+        {/* Professional Experience */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.5 }}
+          style={{
+            marginTop: 32,
+            border: "1px solid rgba(0,180,255,0.2)",
+            borderRadius: 12,
+            padding: "20px 24px",
+            background: "rgba(255,255,255,0.03)",
+          }}
+        >
+          <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>
+            Professional Experience
+          </h4>
+          <h5 style={{ fontSize: 17, color: "#e5e5e5", margin: "0 0 6px" }}>
+            Front-End Developer · Indegene
+          </h5>
+          <p style={{ color: "#aaa", margin: "0 0 12px" }}>
+            Bengaluru, Karnataka, India · February 2026 – Present
+          </p>
+          <ul style={{ margin: 0, paddingLeft: 20, color: "#ccc", lineHeight: 1.8 }}>
+            <li>Developing and maintaining responsive web interfaces.</li>
+            <li>Creating structured, visually consistent pages with HTML5 and CSS3.</li>
+            <li>Implementing frontend UI requirements from design specifications.</li>
+            <li>Debugging UI issues and improving responsiveness and cross-browser compatibility.</li>
+            <li>Collaborating with team members to complete development tasks.</li>
+          </ul>
+          <p style={{ color: "#aaa", marginBottom: 0 }}>
+            <strong style={{ color: "#ccc" }}>Technologies:</strong> HTML5, CSS3,
+            JavaScript, Git, GitHub
+          </p>
         </motion.div>
 
         {/* Education Section with Border Box */}
@@ -103,12 +141,12 @@ export default function Resume() {
           </h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>
-              <strong> MCA - Master of computer application  </strong> 
-              (Bapuji Institute of Engineering and Technology Davangere), 2023–2025 <br />
+              <strong> MCA - Master of Computer Applications </strong>
+              (Bapuji Institute of Engineering and Technology, Davangere), 2023–2025 <br />
               <span style={{ color: "#aaa" }}>GPA: 7.1</span>
             </li>
             <li style={{ marginTop: 8 }}>
-              <strong>BCA - Bachelor of computer application</strong> (Manglore University, 2020-2023) <br />
+              <strong>BCA - Bachelor of Computer Applications</strong> (Mangalore University, 2020–2023) <br />
               <span style={{ color: "#aaa" }}>CGPA: 7.2</span>
             </li>
             <li style={{ marginTop: 8 }}>
@@ -148,40 +186,17 @@ export default function Resume() {
           style={{ marginTop: 40 }}
         >
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>⚙️ Skills</h4>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
-            {[
-              "Python",
-              "C",
-              "C++",
-              "Java",
-              "Kotlin",
-              "Html",
-              "Css",
-              "Javascript",
-              "Php",
-              "React",
-              "MySQL",
-              "Git",
-              "Problem Solving",
-              "Teamwork",
-              "Adaptability",
-              "Creativity",
-            ].map((skill) => (
-              <motion.span
-                key={skill}
-                whileHover={{ scale: 1.1, backgroundColor: "rgba(0,180,255,0.3)" }}
-                style={{
-                  background: "rgba(255,255,255,0.05)",
-                  padding: "6px 12px",
-                  borderRadius: 8,
-                  fontSize: 13,
-                  color: "#ccc",
-                }}
-              >
-                {skill}
-              </motion.span>
-            ))}
-          </div>
+          {[
+            ["Frontend", "HTML5, CSS3, JavaScript, Responsive Web Design, Bootstrap"],
+            ["Programming Languages", "Java, Python, C++"],
+            ["Database", "MySQL, Firebase"],
+            ["Tools", "Git, GitHub, VS Code, Android Studio"],
+            ["Learning / Exploring", "React.js, TypeScript, Next.js"],
+          ].map(([category, skills]) => (
+            <p key={category} style={{ color: "#ccc", margin: "8px 0" }}>
+              <strong style={{ color: "#00b4ff" }}>{category}:</strong> {skills}
+            </p>
+          ))}
         </motion.div>
         <motion.div
           initial={{ opacity: 0, y: 10 }}
@@ -259,7 +274,7 @@ export default function Resume() {
             letterSpacing: 0.3,
           }}
         >
-          ⬇️ Download Resume
+          ⬇️ Download My Resume
         </motion.a>
 
 
