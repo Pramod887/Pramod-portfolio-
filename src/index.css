@@ -797,15 +797,205 @@ h2 {
   font-size: clamp(1.4rem, 4vw, 2rem);
 }
 
-/* about page adjustments */
+/* About section */
+.about-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  color: #fff;
+  background: radial-gradient(circle at top, #0d0d0d, #000);
+}
 .about-content {
   width: 100%;
   max-width: 1100px;
+  margin-top: 1rem;
   padding: 3rem 3.5rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.08);
+  backdrop-filter: blur(10px);
+  text-align: left;
+  line-height: 1.8;
+}
+.about-title,
+.about-subtitle {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.about-title {
+  margin: 0 0 1.2rem;
+  font-size: 1.9rem;
+}
+.about-subtitle {
+  margin: 0 0 1.5rem;
+  font-size: 1.6rem;
+}
+.about-description {
+  margin: 0 0 1rem;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(1rem, 1.6vw, 1.1rem);
+}
+.about-block {
+  margin-top: 3rem;
+}
+.about-card {
+  border-radius: 14px;
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.05);
+}
+.experience-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  border: 1px solid rgba(0, 255, 200, 0.2);
+}
+.experience-logo {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #fff;
+  object-fit: contain;
+}
+.experience-details,
+.education-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.experience-role {
+  margin: 0 0 0.4rem;
+  color: var(--accent-2);
+}
+.experience-meta,
+.experience-date,
+.experience-technologies {
+  margin: 0;
+}
+.experience-meta {
+  color: rgba(255, 255, 255, 0.9);
+}
+.experience-date {
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+.experience-responsibilities {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+.experience-technologies {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.education-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.education-card > svg {
+  flex: 0 0 auto;
+}
+.education-title {
+  margin: 0 0 0.4rem;
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.education-institution,
+.education-result {
+  margin: 0;
+}
+.education-institution {
+  color: rgba(255, 255, 255, 0.85);
+}
+.education-result {
+  margin-top: 0.35rem;
+  color: rgba(255, 255, 255, 0.7);
 }
 @media (max-width: 640px) {
+  .about-section {
+    min-height: auto;
+    padding: 1.5rem 0.75rem;
+  }
   .about-content {
-    padding: 2rem 1.5rem;
+    margin-top: 0;
+    padding: 1.5rem 1.25rem;
+  }
+  .about-title {
+    font-size: 1.65rem;
+  }
+  .about-subtitle {
+    margin-bottom: 1rem;
+    font-size: 1.35rem;
+  }
+  .about-block {
+    margin-top: 2rem;
+  }
+  .about-card {
+    padding: 1.25rem;
+  }
+  .experience-card {
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .experience-logo {
+    width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+  }
+  .experience-details {
+    width: 100%;
+  }
+  .experience-responsibilities {
+    padding-left: 1rem;
+  }
+  .education-card {
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+  .education-card > svg {
+    width: 30px;
+    height: 30px;
+    margin-top: 0.15rem;
+  }
+  .education-title {
+    font-size: 1.05rem;
+  }
+}
+@media (max-width: 480px) {
+  .single-page #about {
+    min-height: auto;
+    padding: 1.25rem 0.75rem;
+  }
+  .about-section {
+    padding: 0;
+  }
+  .about-content {
+    padding: 1.25rem 1rem;
+    border-radius: 14px;
+  }
+  .about-description {
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+  .education-card {
+    padding: 1rem;
+  }
+  .education-title {
+    font-size: 1rem;
   }
 }
 
