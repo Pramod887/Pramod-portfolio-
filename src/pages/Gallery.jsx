@@ -17,6 +17,9 @@ const IMAGES = [
   { id: 10, caption: "Friends meetup — laughs and snapshots", photos: ["/gallery/10.jpg"] },
   { id: 11, caption: "Campus corridor — heading to class", photos: ["/gallery/11.jpg"] },
   { id: 12, caption: "Weekend escape — trains, tracks, and travel plans", photos: ["/gallery/12.jpg"] },
+  { id: 13, caption: "Graduation portrait", photos: ["/gallery/graduation-portrait.jpeg"] },
+  { id: 14, caption: "Graduation with classmates", photos: ["/gallery/graduation-group.jpeg"] },
+  { id: 15, caption: "Graduation celebration", photos: ["/gallery/graduation-selfie.jpeg"] },
 ];
 
 // ✨ Animation Variants
