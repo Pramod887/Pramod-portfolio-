@@ -167,21 +167,13 @@ section {
   align-items: center;
 }
 .nav-link:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.04);
+  color: var(--accent);
+  background: transparent;
 }
 .active-link {
-  color: #fff;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  box-shadow: 0 8px 30px rgba(124, 58, 237, 0.12);
-}
-.underline {
-  width: 70%;
-  height: 2px;
-  margin-top: 4px;
-  border-radius: 1px;
-  background-color: var(--accent);
-  box-shadow: 0 0 6px var(--accent);
+  color: var(--accent);
+  background: transparent;
+  box-shadow: none;
 }
 
 /* Emoji quick links on right */
