@@ -23,16 +23,16 @@ const AboutMe = () => {
 
         {/* --- Description --- */}
         <p className="about-description">
-          I’m <strong>Pramod Kumar M</strong>, a <strong>Front-End Developer at
+          I’m <strong>Pramod Kumar M</strong>, a <strong>Web Developer at
           Indegene</strong> with a Master of Computer Applications background
           and a strong interest in web development. I enjoy creating responsive,
-          user-friendly interfaces using HTML, CSS, and JavaScript.
+          user-friendly interfaces using HTML, CSS, JavaScript and React.js.
         </p>
 
         <p className="about-description">
           My development journey began with academic projects and personal web
           applications, where I discovered an interest in building practical
-          digital solutions. I’m now gaining professional front-end experience
+          digital solutions. I’m now gaining professional web development experience
           while continuing to learn and improve my development skills.
         </p>
 
@@ -66,7 +66,7 @@ const AboutMe = () => {
             />
             <div className="experience-details">
               <h4 className="experience-role">
-                Front-End Developer
+                Web Developer
               </h4>
               <p className="experience-meta">
                 <strong>Indegene</strong> · Bengaluru, Karnataka, India
@@ -82,7 +82,7 @@ const AboutMe = () => {
                 <li>Collaborating with team members to complete development tasks.</li>
               </ul>
               <p className="experience-technologies">
-                <strong>Technologies:</strong> HTML5, CSS3, JavaScript, Git, GitHub
+                <strong>Technologies:</strong> HTML5, CSS3, JavaScript, React.js, Git, GitHub
               </p>
             </div>
           </motion.div>
@@ -121,7 +121,7 @@ const AboutMe = () => {
                   — Davangere
                 </p>
                 <p className="education-result">
-                  GPA: 7.1 | 2023 – 2025
+                  GPA: 8.3 | 2023 – 2025
                 </p>
               </div>
             </motion.div>

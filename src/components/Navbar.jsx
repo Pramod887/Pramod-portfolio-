@@ -74,7 +74,7 @@ export default function Navbar() {
         </motion.div>
         <div className="brand-copy">
           <h1>Pramod Kumar M</h1>
-          <span>Front-End Developer at Indegene</span>
+          <span>Web Developer at Indegene</span>
         </div>
       </div>
 

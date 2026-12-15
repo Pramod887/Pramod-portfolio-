@@ -12,7 +12,7 @@ import facebookLogo from '../../public/facebook.png'
 
 export default function Home() {
   const professions = [
-    'Front-End Developer',
+    'Web Developer',
     'Indegene',
     'Responsive Web Design'
   ]
@@ -30,7 +30,7 @@ export default function Home() {
     { label: '📍 Location', value: 'Bengaluru, Karnataka, India' },
     {
       label: '💼 Role & Status',
-      value: 'Currently employed at Indegene as a Front-End Developer'
+      value: 'Currently employed at Indegene as a Web Developer'
     },
     { label: '📧 Contact', value: 'pr75090@gmail.com' }
   ]
@@ -82,11 +82,11 @@ export default function Home() {
           </h1>
 
           <p className="typing-effect home-subheading">
-            Front-End Developer at Indegene
+            Web Developer at Indegene
           </p>
 
           <p className="home-intro">
-            I'm a Front-End Developer at Indegene, passionate about building responsive, user-friendly web experiences using modern web technologies.
+            I'm a Web Developer at Indegene, passionate about building responsive, user-friendly web experiences using modern web technologies.
           </p>
 
           <div className="home-cta">

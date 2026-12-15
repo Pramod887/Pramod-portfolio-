@@ -1,6 +1,6 @@
 # 💻 Pramod Kumar M — Portfolio Website
 
-Welcome to my personal **portfolio website**, built with **React.js**, **Framer Motion**, and modern UI/UX principles. It showcases my projects, technical skills, and professional experience as a **Front-End Developer at Indegene** and MCA graduate.
+Welcome to my personal **portfolio website**, built with **React.js**, **Framer Motion**, and modern UI/UX principles. It showcases my projects, technical skills, and professional experience as a **Web Developer at Indegene** and MCA graduate.
 
 ---
 

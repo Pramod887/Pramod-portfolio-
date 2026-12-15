@@ -56,7 +56,7 @@ export default function Resume() {
               👨‍💻 Pramod Kumar M
             </h3>
             <p style={{ marginTop: 10, fontSize: 15, color: "#ccc" }}>
-              Front-End Developer at Indegene | MCA Graduate
+              Web Developer at Indegene | MCA Graduate
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
               📍 Bengaluru, Karnataka, India
@@ -80,7 +80,7 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-              Front-End Developer at Indegene and MCA graduate passionate about
+              Web Developer at Indegene and MCA graduate passionate about
               building responsive, user-friendly web interfaces. Experienced in
               academic and personal projects, with a focus on HTML, CSS,
               JavaScript, and clean UI implementation.
@@ -105,7 +105,7 @@ export default function Resume() {
             Professional Experience
           </h4>
           <h5 style={{ fontSize: 17, color: "#e5e5e5", margin: "0 0 6px" }}>
-            Front-End Developer · Indegene
+            Web Developer · Indegene
           </h5>
           <p style={{ color: "#aaa", margin: "0 0 12px" }}>
             Bengaluru, Karnataka, India · February 2026 – Present
@@ -143,7 +143,7 @@ export default function Resume() {
             <li>
               <strong> MCA - Master of Computer Applications </strong>
               (Bapuji Institute of Engineering and Technology, Davangere), 2023–2025 <br />
-              <span style={{ color: "#aaa" }}>GPA: 7.1</span>
+              <span style={{ color: "#aaa" }}>GPA: 8.3</span>
             </li>
             <li style={{ marginTop: 8 }}>
               <strong>BCA - Bachelor of Computer Applications</strong> (Mangalore University, 2020–2023) <br />
